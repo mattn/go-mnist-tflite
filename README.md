@@ -1,5 +1,11 @@
 # go-mnist-tflite
 
+> **This repository is archived.** TensorFlow Lite has been succeeded by
+> LiteRT, and this project now lives on as
+> [go-mnist-litert](https://github.com/mattn/go-mnist-litert), which runs the
+> same model with [go-litert](https://github.com/mattn/go-litert) and
+> builds without cgo.
+
 Read handwritten digits with a convolutional neural network, in Go only.
 
 A sibling project of
